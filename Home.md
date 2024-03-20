@@ -4,4 +4,4 @@
 
 ### Para mayor información
 
-Pulse aquí
+[Pulse aquí](Contact)
